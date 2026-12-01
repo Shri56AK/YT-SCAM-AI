@@ -1,0 +1,5 @@
+model,best_cv_f1,best_params
+LinearSVC,0.9596546423751471,"{""classifier__C"": 2.0, ""tfidf__max_features"": 5000, ""tfidf__min_df"": 1, ""tfidf__ngram_range"": [1, 2]}"
+ExtraTrees,0.9496111028324605,"{""classifier__max_depth"": null, ""classifier__n_estimators"": 200, ""tfidf__max_features"": 5000, ""tfidf__ngram_range"": [1, 2]}"
+LogisticRegression,0.9480291776977712,"{""classifier__C"": 2.0, ""tfidf__max_features"": 5000, ""tfidf__min_df"": 2, ""tfidf__ngram_range"": [1, 1]}"
+RandomForest,0.9363068045403669,"{""classifier__max_depth"": null, ""classifier__n_estimators"": 400, ""tfidf__max_features"": 5000, ""tfidf__ngram_range"": [1, 2]}"

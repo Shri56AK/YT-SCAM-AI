@@ -1,0 +1,66 @@
+{
+  "selected_model": "LinearSVC",
+  "selection_metric": "mean_stratified_cv_f1",
+  "best_cross_validation_f1": 0.9596546423751471,
+  "test_metrics": {
+    "accuracy": 0.9659685863874345,
+    "precision": 0.9591836734693877,
+    "recall": 0.9740932642487047,
+    "f1": 0.9665809768637532
+  },
+  "classification_report": {
+    "0": {
+      "precision": 0.9731182795698925,
+      "recall": 0.9576719576719577,
+      "f1-score": 0.9653333333333334,
+      "support": 189.0
+    },
+    "1": {
+      "precision": 0.9591836734693877,
+      "recall": 0.9740932642487047,
+      "f1-score": 0.9665809768637532,
+      "support": 193.0
+    },
+    "accuracy": 0.9659685863874345,
+    "macro avg": {
+      "precision": 0.9661509765196401,
+      "recall": 0.9658826109603311,
+      "f1-score": 0.9659571550985433,
+      "support": 382.0
+    },
+    "weighted avg": {
+      "precision": 0.9660780204667581,
+      "recall": 0.9659685863874345,
+      "f1-score": 0.965963687263624,
+      "support": 382.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      181,
+      8
+    ],
+    [
+      5,
+      188
+    ]
+  ],
+  "dataset_rows_after_cleaning": 1909,
+  "train_rows": 1527,
+  "test_rows": 382,
+  "cv_folds": 5,
+  "label_mapping": {
+    "0": "not_spam",
+    "1": "spam"
+  },
+  "probability_note": "Calibrated model scores; not a guarantee that a comment or URL is safe.",
+  "best_params": {
+    "classifier__C": 2.0,
+    "tfidf__max_features": 5000,
+    "tfidf__min_df": 1,
+    "tfidf__ngram_range": [
+      1,
+      2
+    ]
+  }
+}

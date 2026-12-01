@@ -1,0 +1,35 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.vs/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local datasets
+data/raw/*.csv
+!data/raw/.gitkeep
+
+# Local YouTube analysis exports
+youtube_comment_analysis.csv
+
+# Keep trained model out of ignore rules:
+# models/*.joblib
